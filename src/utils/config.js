@@ -1,0 +1,1 @@
+export const config={appName:import.meta.env.VITE_APP_NAME||'Kairo',initialCash:Number(import.meta.env.VITE_INITIAL_CASH)||100000,defaultCurrency:import.meta.env.VITE_DEFAULT_CURRENCY||'INR',tickInterval:Number(import.meta.env.VITE_TICK_INTERVAL_MS)||2200,envLabel:import.meta.env.VITE_ENV_LABEL||'Production Ready'};

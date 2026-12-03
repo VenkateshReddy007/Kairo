@@ -1,0 +1,7 @@
+.app-shell[data-theme="dark"] [class*="_panel_"]{background:#141c16!important;border-color:#2a372e!important;box-shadow:0 6px 20px #00000014!important}
+.app-shell[data-theme="dark"] [class*="_panel_"]:hover{border-color:#3b4c3e!important;box-shadow:0 9px 24px #0002!important}
+.app-shell[data-theme="dark"] [class*="_header_"] h3{color:#e1e9e1!important}
+.app-shell[data-theme="dark"] [class*="_eyebrow_"]{color:#93a093!important}
+.app-shell[data-theme="dark"] [class*="_actions_"] button{background:#1a241d!important;border-color:#344137!important;color:#a8b7a9!important}
+.app-shell[data-theme="dark"] [class*="_actions_"] button:hover{color:#bfe8c4!important;border-color:#64856b!important}
+.brand-mark{overflow:hidden;background:#f0ebe4!important;border-color:#ded6cb!important}.brand-mark img{display:block;width:100%;height:100%;object-fit:contain}

@@ -1,0 +1,39 @@
+[class*="_brandMark_"]{overflow:hidden;background:#f0ebe4!important;border:1px solid #e4ddd3}
+[class*="_brandMark_"] img{display:block;width:100%;height:100%;object-fit:contain}
+[class*="_themeToggle_"]{width:34px;height:34px;display:grid;place-items:center;border:1px solid #dfe6dd;border-radius:8px;background:#fff;color:#536b59;transition:all .18s}
+[class*="_themeToggle_"]:hover{border-color:#9fc7a5;background:#f2f8f1;color:#315d3d}
+[class*="_site_"][class*="_dark_"]{background:#0d1310;color:#e4ece4;--paper:#0d1310;--ink:#e4ece4;--muted:#9aa79b;--line:#2a372e}
+[class*="_site_"][class*="_dark_"] [class*="_nav_"]{border-color:#26322a}
+[class*="_site_"][class*="_dark_"] [class*="_brand_"]{color:#e2ebe2}
+[class*="_site_"][class*="_dark_"] [class*="_brandMark_"]{background:#f0ebe4!important}
+[class*="_site_"][class*="_dark_"] [class*="_navLinks_"] a,[class*="_site_"][class*="_dark_"] [class*="_login_"]{color:#a9b6aa}
+[class*="_site_"][class*="_dark_"] [class*="_navLinks_"] a:hover{color:#d3ead5}
+[class*="_site_"][class*="_dark_"] [class*="_themeToggle_"]{background:#1a241d;border-color:#344137;color:#d4e6d6}
+[class*="_site_"][class*="_dark_"] [class*="_hero_"] h1,[class*="_site_"][class*="_dark_"] [class*="_sectionIntro_"] h2,[class*="_site_"][class*="_dark_"] [class*="_bottomCta_"] h2{color:#e4ece4}
+[class*="_site_"][class*="_dark_"] [class*="_hero_"] h1 em,[class*="_site_"][class*="_dark_"] [class*="_sectionIntro_"] h2 em{color:#a4c8a7}
+[class*="_site_"][class*="_dark_"] [class*="_lede_"],[class*="_site_"][class*="_dark_"] [class*="_sectionIntro_"] p,[class*="_site_"][class*="_dark_"] [class*="_bottomCta_"] p{color:#9aa79b}
+[class*="_site_"][class*="_dark_"] [class*="_trust_"]{color:#99a69a}
+[class*="_site_"][class*="_dark_"] [class*="_glow_"]{background:radial-gradient(ellipse,#1d3022 0%,#142118 42%,transparent 72%)}
+[class*="_site_"][class*="_dark_"] [class*="_dashCard_"],[class*="_site_"][class*="_dark_"] [class*="_floatCard_"],[class*="_site_"][class*="_dark_"] [class*="_featureCard_"]{background:#151e18;border-color:#2a372e;color:#dce6dc;box-shadow:0 20px 60px #0003}
+[class*="_site_"][class*="_dark_"] [class*="_cardLabel_"],[class*="_site_"][class*="_dark_"] [class*="_dashBottom_"] small,[class*="_site_"][class*="_dark_"] [class*="_floatCard_"] small{color:#9aa79b}
+[class*="_site_"][class*="_dark_"] [class*="_dashAmount_"],[class*="_site_"][class*="_dark_"] [class*="_dashBottom_"] b,[class*="_site_"][class*="_dark_"] [class*="_floatCard_"] b{color:#e1eae1}
+[class*="_site_"][class*="_dark_"] [class*="_chartLabels_"],[class*="_site_"][class*="_dark_"] [class*="_chartDates_"]{color:#829084}
+[class*="_site_"][class*="_dark_"] [class*="_gridLines_"] i{border-color:#29352d}
+[class*="_site_"][class*="_dark_"] [class*="_cardDivider_"]{background:#29352d}
+[class*="_site_"][class*="_dark_"] [class*="_dashTop_"] button{background:#1b261f;border-color:#344137;color:#b7c5b8}
+[class*="_site_"][class*="_dark_"] [class*="_marketBand_"]{border-color:#29362d}
+[class*="_site_"][class*="_dark_"] [class*="_bandLabel_"],[class*="_site_"][class*="_dark_"] [class*="_bandSub_"],[class*="_site_"][class*="_dark_"] [class*="_marketTile_"]>span{color:#9aa79b}
+[class*="_site_"][class*="_dark_"] [class*="_marketTile_"]{border-color:#29362d}
+[class*="_site_"][class*="_dark_"] [class*="_marketTile_"] b{color:#e1eae1}
+[class*="_site_"][class*="_dark_"] [class*="_features_"]{background:#0d1310}
+[class*="_site_"][class*="_dark_"] [class*="_featureCard_"] h3{color:#e1eae1}
+[class*="_site_"][class*="_dark_"] [class*="_featureCard_"] p,[class*="_site_"][class*="_dark_"] [class*="_checkList_"] span{color:#9aa79b}
+[class*="_site_"][class*="_dark_"] [class*="_featureIcon_"]{background:#233329;color:#a6d5ae}
+[class*="_site_"][class*="_dark_"] [class*="_miniLedger_"]{background:#121a15;border-color:#2b372e}
+[class*="_site_"][class*="_dark_"] [class*="_miniLedger_"]>div{border-color:#29352d;color:#a7b4a8}
+[class*="_site_"][class*="_dark_"] [class*="_assetTiles_"] span{background:#101712;border-color:#2d3b31}
+[class*="_site_"][class*="_dark_"] [class*="_assetTiles_"] small{color:#d8e3d9}
+[class*="_site_"][class*="_dark_"] [class*="_bottomCta_"]{background:#18251b;border-color:#2d3e30}
+[class*="_site_"][class*="_dark_"] [class*="_bottomDecor_"]{color:#223429}
+[class*="_site_"][class*="_dark_"] [class*="_footer_"]{border-color:#29362d;color:#9ba89c}
+@media(max-width:600px){[class*="_themeToggle_"]{width:30px;height:30px}}
