@@ -1,41 +1,68 @@
-# Kairo
+<p align="center">
+  <img src="public/kairo-logo.jpg" alt="Kairo bull and candlestick mark" height="84" />
+</p>
 
-**A clearer view of your money. A safer place to explore the market.**
+<h1 align="center">Kairo</h1>
 
-Kairo brings everyday cashflow, monthly budgets, portfolio tracking, and paper trading into one responsive React app. Its built-in market simulator uses virtual money and generated prices, so every trade stays a practice trade.
+<p align="center"><strong>Personal finance clarity. A market simulator to explore what’s next.</strong></p>
 
-![Kairo bull and candlestick logo](public/kairo-logo.jpg)
+<p align="center">
+  <img alt="React 18" src="https://img.shields.io/badge/React-18-149ECA?logo=react&logoColor=white" />
+  <img alt="Vite 6" src="https://img.shields.io/badge/Vite-6-646CFF?logo=vite&logoColor=white" />
+  <img alt="React Router 7" src="https://img.shields.io/badge/React_Router-7-CA4245?logo=reactrouter&logoColor=white" />
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-ES2022-F7DF1E?logo=javascript&logoColor=222" />
+</p>
 
-## What you can do
+Kairo brings cashflow tracking, budgets, portfolio insights, and paper trading together in one responsive interface. Use the seeded demo portfolio to explore the product, then practice trades with virtual funds in the simulated market.
 
-- **See your financial picture:** net worth, buying power, unrealized P&L, cashflow, and savings rate.
-- **Track cashflow:** add income and expenses, search and filter the ledger, export CSV, and adjust category budgets.
-- **Explore simulated markets:** screen NSE equities, US technology stocks, and crypto; search symbols; and build a watchlist.
-- **Practice trades:** place market or limit buy/sell orders, set allocation sizes, save a trade thesis, and review your holdings and trade history.
-- **Keep your own setup:** toggle light and dark themes, change the display currency, and persist demo data in your browser.
-- **Explore on desktop or mobile:** layouts adapt to smaller screens, with direct links between markets, assets, and portfolio positions.
+> **Demo only:** prices and order-book depth are simulated. Kairo does not connect to a broker or bank, and trades never move real money.
 
-## Screens
+<p align="center">
+  <a href="#quick-start">Quick start</a> ·
+  <a href="#product-tour">Product tour</a> ·
+  <a href="#configuration">Configuration</a> ·
+  <a href="#deployment">Deployment</a>
+</p>
 
-| Route | What’s there |
+---
+
+## Product tour
+
+| Area | Explore |
 | --- | --- |
-| `/` | Kairo landing page and product overview |
-| `/dashboard` | Net worth, portfolio trend, watchlist, budgets, and recent activity |
-| `/finance` | Cashflow summary, transaction form, budgets, expense breakdown, and ledger |
-| `/market` | Searchable market screener and simulator controls |
-| `/market/:symbol` | Asset chart, simulated order book, order ticket, position, and trade history |
-| `/portfolio` | Holdings, allocation, P&L, and execution history |
+| **Landing page** | Product overview, market snapshot, and shared light/dark theme toggle. |
+| **Dashboard** | Net worth, buying power, unrealized P&L, cashflow, portfolio trend, watchlist, budgets, and recent activity. |
+| **Personal finance** | Add income and expenses, adjust category budgets, filter the ledger, and export transactions to CSV. |
+| **Market simulator** | Screen NSE equities, US technology stocks, and crypto; search assets, manage a watchlist, and control simulated market ticks. |
+| **Asset detail** | Inspect the price chart and simulated order book; submit market or limit paper orders with allocation shortcuts and a saved trade thesis. |
+| **Portfolio** | Review holdings, allocation, unrealized P&L, and paper-trading execution history. |
 
-## Run locally
+### Routes
 
-**Requirements:** Node.js 18+ and npm.
+| Path | Page |
+| --- | --- |
+| `/` | Kairo landing page |
+| `/dashboard` | Executive overview |
+| `/finance` | Cashflow, budgets, and transaction ledger |
+| `/market` | Market screener and simulator controls |
+| `/market/:symbol` | Asset terminal and order ticket |
+| `/portfolio` | Holdings and trade history |
+
+## Quick start
+
+### Requirements
+
+- Node.js 18 or newer
+- npm
+
+### Install and run
 
 ```bash
-npm install
+npm ci
 npm run dev
 ```
 
-Vite prints the local URL in the terminal (usually `http://localhost:5173`).
+Open the URL Vite prints in the terminal (by default, `http://localhost:5173`).
 
 ### Production build
 
@@ -44,39 +71,62 @@ npm run build
 npm run preview
 ```
 
+The production bundle is written to `dist/`.
+
 ## Configuration
 
-Copy `.env.example` to `.env` to change the local defaults:
+Kairo works with built-in defaults. To customize your local setup, copy `.env.example` to `.env` and edit the values:
 
-| Variable | Default | Purpose |
+| Variable | Default | Description |
 | --- | --- | --- |
-| `VITE_APP_NAME` | `Kairo` | Browser title |
-| `VITE_INITIAL_CASH` | `100000` | Starting simulated cash in INR |
-| `VITE_DEFAULT_CURRENCY` | `INR` | Initial display currency (`INR` or `USD`) |
-| `VITE_TICK_INTERVAL_MS` | `2200` | Simulated market tick interval |
-| `VITE_ENV_LABEL` | `Production Ready` | Environment label in the app |
+| `VITE_APP_NAME` | `Kairo` | Browser tab title. |
+| `VITE_INITIAL_CASH` | `100000` | Starting paper cash, denominated in INR. |
+| `VITE_DEFAULT_CURRENCY` | `INR` | Initial display currency: `INR` or `USD`. |
+| `VITE_TICK_INTERVAL_MS` | `2200` | Base interval between simulated price updates. |
+| `VITE_ENV_LABEL` | `Production Ready` | Environment label shown in the app shell. |
 
-Vite exposes client-side variables prefixed with `VITE_`; don’t put secrets in them.
+Vite exposes `VITE_` variables in client-side code. Keep credentials and secrets out of `.env` values intended for this app.
 
-## Notes on demo data
+## Demo behavior and saved data
 
-Market prices and order-book depth are generated locally. The app does not connect to a broker, bank, or live market feed, and paper orders do not move real money. Portfolio state is stored in this browser’s `localStorage`; use **Reset demo data** to restore the starter portfolio. The USD view converts the INR-based demo values at a fixed illustrative rate of ₹83.2 per USD.
+- Starter prices, market events, and order-book levels are generated locally; they are not live market data.
+- Portfolio, cash, transactions, budgets, watchlist, and theme preference are saved in browser `localStorage`.
+- **Reset demo data** restores the starter finance and portfolio data in the current browser.
+- The USD display is illustrative: INR-base demo values are converted at a fixed rate of ₹83.2 per USD.
+- `/` focuses the market search field, and `Space` toggles the simulator when focus is outside a text input.
 
-## Stack
+## Built with
 
-- React 18 and Vite
+- React 18 and Vite 6
 - React Router 7
+- JavaScript and JSX
 - CSS Modules with shared design tokens
-- Lucide icons and hand-built responsive SVG charts
+- Lucide icons and custom responsive SVG charts
 - Browser `localStorage` for demo persistence
 
-## Deploy
+## Project structure
 
-The repository includes `netlify.toml` and `public/_redirects` for a Vite build with SPA route fallback. Connect the repository to Netlify and use the included build settings:
+```text
+public/                  Static logo and Netlify SPA redirect
+src/
+  components/            Forms, charts, panels, and reusable UI
+  data/                  Seed portfolio, transactions, and assets
+  pages/                  Landing page
+  styles/                 Design tokens and theme styles
+  utils/                  App configuration
+  App.jsx                 Shared state, routing, and app shell
+  main.jsx                React entry point
+```
 
-- Build command: `npm run build`
-- Publish directory: `dist`
+## Deployment
+
+The repository includes `netlify.toml` and `public/_redirects` for client-side route fallback on Netlify.
+
+| Setting | Value |
+| --- | --- |
+| Build command | `npm run build` |
+| Publish directory | `dist` |
 
 ## License
 
-No license has been added yet. All rights remain with the project owner.
+This repository does not currently include a `LICENSE` file.
